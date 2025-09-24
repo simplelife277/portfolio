@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+    }
+    .navbar-custom {
+      background-color: yellow;
+    }
+    .hero {
+      background: url("photo/download3.jpeg") no-repeat center center/cover;
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      color: rgb(245, 243, 243);
+    }
+    .hero img {
+      max-width: 300px;
+      height: auto;
+    }
+    .social-icons img {
+      width: 50px;
+      height: 50px;
+      margin-right: 10px;
+      transition: transform 0.3s;
+    }
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+    #knight img{
+        justify-content: space-evenly;
+        transition: all 0.5s ease-in-out;
+    }
+    #knight{
+        transform: scale(0.8);
+        }
+    #knight:hover{
+        transform:scale(0.8) rotate(5deg);
+        background-color: yellow;
+        border: 8px solid yellow;
+        }
+    #knight:hover .as{
+        transform: scale(0.8);
+        }
+    #knight.as:hover{
+        transform:scale(0.8) rotate(5deg);
+        background-color: pink;
+        border: 8px solid pink;
+        }
+    footer {
+      background-color: yellow;
+      text-align: center;
+      padding: 15px;
+      color: blue;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom shadow-sm">
+    <div class="container-fluid">
+      <h1 class="fw-bold text-primary">SARAVANAN T</h1>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse ms-auto" id="navbarNav">
+        <div class="ms-auto">
+          <a href="#" class="btn btn-outline-dark me-2" onclick="location.reload()">HOME</a>
+          <a href="education.html" class="btn btn-outline-dark me-2">EDUCATION</a>
+          <a href="#" class="btn btn-outline-dark me-2">PROJECT</a>
+          <a href="resume.pdf" class="btn btn-outline-dark me-2">Resume</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center text-center text-md-start">
+        <!-- Left Column -->
+        <div class="col-md-6">
+          <h1 id="h1">HI there,</h1>
+          <h1 id="h2">This is <span class="text-warning"><i>Saravanan</i></span>,</h1>
+          <h1 id="h3">Web Developer</h1>
+
+          <button class="btn btn-success btn-lg my-3" id="b">About</button>
+
+          <div class="social-icons mt-3">
+            <a href="https://github.com/simplelife277"><img src="photo/github.png" alt="GitHub"></a>
+            <a href="https://www.linkedin.com/in/saravanan277/"><img src="photo/linkedin.png" alt="LinkedIn"></a>
+            <a href="https://www.instagram.com/only_one.crush/"><img src="photo/instagram.png" alt="Instagram"></a>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-md-6 text-center" id="visible">
+          <img src="photo/profile.jpg" alt="Profile" class="rounded-circle img-fluid">
+        </div>
+
+        <!-- Hidden About Section -->
+        <div class="col-md-5 text-center d-none" id="hidden">
+          <h3>I'm a passionate web developer who builds stylish and functional websites.</h3>
+          <h3>I love creating using HTML, CSS, JavaScript, and modern frameworks.</h3>
+          <div class="d-flex justify-content-center flex-wrap" id="knight">
+            <img src="photo/html.png" class="m-2 as" width="60" alt="HTML" >
+            <img src="photo/css.png" class="m-2 as" width="60" alt="CSS">
+            <img src="photo/javascript.png" class="m-2 as" width="60" alt="JavaScript">
+            <img src="photo/react.png" class="m-2 as" width="60" alt="React">
+        <!-- <img src="node" class="as" alt="">
+             <img src="mongo" class="as" alt=""> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+  📧 <a href="mailto:ssaravanansaravanan277@gmail.com" class="text-primary fw-bold">
+    ssaravanansaravanan277@gmail.com
+  </a> 
+  | 📞 <a href="tel:9360386421" class="text-primary fw-bold">93603 86421</a>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('b').onclick = function () {
+      document.getElementById('h1').innerHTML = "Junior Developer";
+      document.getElementById('h2').innerHTML = "B.com (Computer Application)";
+      document.getElementById('h3').innerHTML = "Ready to work";
+      document.getElementById('visible').classList.add('d-none');
+      document.getElementById('hidden').classList.remove('d-none');
+    }
+  </script>
+</body>
+</html>
